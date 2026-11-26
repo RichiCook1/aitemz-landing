@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /onboarding.html$
 
-Sitemap: https://aitemz.com/sitemap.xml
+Sitemap: https://pintelligence.com/sitemap.xml

@@ -15,7 +15,7 @@
     --grad: linear-gradient(115deg, #ee6bcf 0%, #f59494 45%, #fcc24c 100%);
     --mono: 'Roboto Mono', ui-monospace, Menlo, monospace;
     --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    --aitemz: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --pi: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     --error:#ee6bcf;
   }
 
@@ -94,7 +94,7 @@
   .brand-mark{width:36px;height:18px;display:inline-block;position:relative}
   .brand-mark svg{width:100%;height:100%;display:block;color:var(--white)}
   .brand-word{
-    font-family:var(--aitemz);font-weight:300;font-size:22px;
+    font-family:var(--pi);font-weight:300;font-size:22px;
     letter-spacing:-0.025em;line-height:1;
   }
   .nav-status{
@@ -141,7 +141,7 @@
     content:"";width:20px;height:1px;background:var(--white);
   }
   .side h1{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:clamp(40px,4.4vw,60px);
     line-height:0.98;letter-spacing:-0.04em;
     color:var(--white);
@@ -254,7 +254,7 @@
     color:var(--grey-60);text-transform:uppercase;
   }
   .fset-title{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:26px;letter-spacing:-0.025em;
     color:var(--white);
   }
@@ -474,7 +474,7 @@
     padding:0 8px;
   }
   .slider-value{
-    font-family:var(--aitemz);font-weight:300;font-size:32px;
+    font-family:var(--pi);font-weight:300;font-size:32px;
     letter-spacing:-0.025em;color:var(--white);
     line-height:1;
   }
@@ -569,7 +569,7 @@
     color:var(--white);font-size:24px;
   }
   .success h2{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:clamp(40px,5vw,72px);
     letter-spacing:-0.04em;line-height:.98;
     max-width:18ch;

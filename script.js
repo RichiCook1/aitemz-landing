@@ -10,11 +10,11 @@
     if (!intro || !grid) return;
 
     // Already played this session → strip it immediately, no flash.
-    if (sessionStorage.getItem('aitemz_intro_v1') === 'shown') {
+    if (sessionStorage.getItem('pi_intro_v1') === 'shown') {
       intro.remove();
       return;
     }
-    sessionStorage.setItem('aitemz_intro_v1', 'shown');
+    sessionStorage.setItem('pi_intro_v1', 'shown');
     document.body.classList.add('qr-locked');
     // Hold the page at the top while the overlay is up.
     window.scrollTo(0, 0);

@@ -145,7 +145,7 @@
     };
 
     // notify admin parent if embedded
-    try { window.parent.postMessage({type:'aitemz:onboarding', ...payload}, '*'); } catch(e){}
+    try { window.parent.postMessage({type:'pi:onboarding', ...payload}, '*'); } catch(e){}
 
     document.getElementById('successName').textContent = payload.firstName || '';
     document.getElementById('successEmail').textContent = email;

@@ -15,14 +15,14 @@
     --grad: linear-gradient(115deg, #ee6bcf 0%, #f59494 45%, #fcc24c 100%);
     --mono: 'Roboto Mono', ui-monospace, Menlo, monospace;
     --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    /* Aitemz Sans — humanist grotesque, rendered via Helvetica Neue proxy until
+    /* Pi Sans — humanist grotesque, rendered via Helvetica Neue proxy until
        the licensed outlines ship. Always set at light weight per the specimen. */
-    --aitemz: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    --pi: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   }
 
-  /* Aitemz Sans utility — wordmark + display use */
-  .aitemz-sans{
-    font-family:var(--aitemz);
+  /* Pi Sans utility — wordmark + display use */
+  .pi-sans{
+    font-family:var(--pi);
     font-weight:300;
     letter-spacing:-0.02em;
     text-transform:none;
@@ -126,7 +126,7 @@
      descender lift the box top), so we nudge the wordmark UP a hair to put
      the visual mass on-axis. */
   .brand-word{
-    font-family:var(--aitemz);font-weight:400;font-size:34px;
+    font-family:var(--pi);font-weight:400;font-size:34px;
     letter-spacing:-0.028em;text-transform:none;
     line-height:1;
     display:inline-flex;align-items:flex-start;
@@ -137,7 +137,7 @@
   /* Registered-trademark mark trailing the wordmark — small superscript so it
      doesn't dominate the lockup but is still visible at typical nav sizes. */
   .brand-r{
-    font-family:var(--aitemz);
+    font-family:var(--pi);
     font-size:0.42em;
     font-weight:400;
     line-height:1;
@@ -321,7 +321,7 @@
     grid-column:1 / span 5;
     grid-row:3;                /* sandwiched between two 1fr spacers → centered */
     align-self:end;
-    font-family:var(--aitemz);
+    font-family:var(--pi);
     font-weight:300;
     /* Size against BOTH viewport width and height so the headline never
        outgrows the available hero space. min() picks the smaller of the
@@ -376,7 +376,7 @@
   }
   .hero-sub{
     grid-column:1 / span 3;
-    font-family:var(--aitemz);
+    font-family:var(--pi);
     font-weight:300;
     font-size:clamp(19px, min(1.8vw, 2.9vh), 26px);
     line-height:1.4;
@@ -517,7 +517,7 @@
   }
   .section-heading{
     grid-column:2 / span 4;
-    font-family:var(--aitemz);
+    font-family:var(--pi);
     font-weight:300;
     font-size:clamp(32px,4.4vw,64px);
     line-height:1.02;
@@ -637,7 +637,7 @@
   }
   .principle .q{
     grid-column:1 / span 5;
-    font-family:var(--aitemz);
+    font-family:var(--pi);
     font-weight:300;
     font-size:clamp(56px,9.2vw,148px);
     line-height:0.96;
@@ -757,7 +757,7 @@
     background:rgba(248,248,247,0.06);
   }
   .stat-num{
-    font-family:var(--aitemz);
+    font-family:var(--pi);
     font-weight:300;
     font-size:clamp(44px,5.4vw,84px);
     line-height:1;
@@ -780,7 +780,7 @@
 
   /* ---------- COMPARE — TWO-COLUMN, ICON-LED ----------
      Replaces the old grid table. Two side-by-side columns: traditional
-     (left, dimmed) and AITEM (right, full presence). Each row is an icon
+     (left, dimmed) and PRODUCT (right, full presence). Each row is an icon
      + bold lead phrase + descriptive line. Mobile collapses to a stacked
      two-section card list. */
   .compare-two{
@@ -804,7 +804,7 @@
     gap:36px;
     position:relative;
   }
-  .cmp-col.aitem{
+  .cmp-col.product{
     background:
       radial-gradient(ellipse 80% 60% at 80% 0%, rgba(238,107,207,0.05), transparent 60%),
       radial-gradient(ellipse 60% 50% at 20% 100%, rgba(252,194,76,0.04), transparent 60%);
@@ -827,7 +827,7 @@
        little reserved space below h3 (room for it visually) */
     background:linear-gradient(to bottom, var(--black) 0%, var(--black) 88%, transparent 100%);
   }
-  .cmp-col.aitem .cmp-col-head{
+  .cmp-col.product .cmp-col-head{
     background:linear-gradient(to bottom, #0c0a09 0%, #0c0a09 88%, transparent 100%);
   }
 
@@ -840,7 +840,7 @@
     z-index:2;
     background:var(--black);
   }
-  .cmp-col.aitem .cmp-col-head h3{background:#0c0a09}
+  .cmp-col.product .cmp-col-head h3{background:#0c0a09}
 
   /* Progress rail sits at the bottom of the sticky head. Extra margin-top
      reserves room above it where the eyebrow lands at the end of the
@@ -869,7 +869,7 @@
   /* Gradient progress bar — sits flush along the bottom of the sticky header,
      fills horizontally based on the section's scroll progress (driven by JS
      setting --cmp-progress on .compare-two). The traditional column uses a
-     muted greyscale fill; the aitem column uses the brand gradient. */
+     muted greyscale fill; the product column uses the brand gradient. */
   .cmp-progress{
     position:relative;
     height:2px;width:100%;
@@ -883,7 +883,7 @@
     background:linear-gradient(90deg, rgba(255,255,255,0.16), rgba(255,255,255,0.42));
     transition:width .15s linear;
   }
-  .cmp-col.aitem .cmp-progress-fill{
+  .cmp-col.product .cmp-progress-fill{
     background:var(--grad);
     opacity:.85;
   }
@@ -892,7 +892,7 @@
     font-family:var(--mono);font-size:11px;letter-spacing:.22em;
     text-transform:uppercase;color:var(--grey-60);
   }
-  .cmp-col.aitem .cmp-col-eyebrow{color:var(--white)}
+  .cmp-col.product .cmp-col-eyebrow{color:var(--white)}
   .cmp-col-eyebrow .d{
     width:6px;height:6px;border-radius:50%;
     background:var(--grad);
@@ -901,7 +901,7 @@
     background:var(--grey-80);
   }
   .cmp-col h3{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:clamp(36px, 4.4vw, 60px);
     line-height:1.02;letter-spacing:-0.035em;
     color:var(--white);
@@ -936,12 +936,12 @@
     border-color:var(--line);
     background:transparent;
   }
-  .cmp-col.aitem .cmp-icon{
+  .cmp-col.product .cmp-icon{
     color:var(--white);
     border-color:var(--line-strong);
     background:rgba(238,107,207,0.04);
   }
-  .cmp-col.aitem .cmp-row:hover .cmp-icon{
+  .cmp-col.product .cmp-row:hover .cmp-icon{
     border-color:rgba(238,107,207,0.55);
     background:rgba(238,107,207,0.08);
   }
@@ -953,13 +953,13 @@
     stroke-linejoin:round;
   }
   .cmp-body .cmp-title{
-    font-family:var(--aitemz);font-weight:400;
+    font-family:var(--pi);font-weight:400;
     font-size:21px;line-height:1.2;letter-spacing:-0.018em;
     color:var(--white);
     margin-bottom:6px;
   }
   .cmp-col.traditional .cmp-body .cmp-title{color:var(--grey)}
-  .cmp-col.aitem .cmp-body .cmp-title em{
+  .cmp-col.product .cmp-body .cmp-title em{
     font-style:italic;
     background:var(--grad);
     -webkit-background-clip:text;background-clip:text;
@@ -1350,7 +1350,7 @@
   /* SCREEN 3 — outfits + carousels */
   .ph-looks{padding:56px 16px 22px;display:flex;flex-direction:column;gap:18px}
   .ph-looks h4{
-    font-family:var(--aitemz);font-weight:400;
+    font-family:var(--pi);font-weight:400;
     font-size:17px;letter-spacing:-0.02em;color:#070707;line-height:1.2;
   }
   .ph-looks h4 em{font-style:italic;color:#76746f}
@@ -1402,13 +1402,13 @@
     object-fit:contain;
   }
 
-  /* SCREEN 4 — claim your aitem */
+  /* SCREEN 4 — claim your product */
   .ph-claim{
     padding:56px 16px 22px;background:#070707;color:#f0eeea;min-height:540px;
     display:flex;flex-direction:column;gap:14px;
   }
   .ph-claim h4{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:24px;letter-spacing:-0.025em;line-height:1.05;color:#f0eeea;
   }
   .ph-claim h4 em{font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -1469,7 +1469,7 @@
   /* === legacy ph-lead retained for back-compat but unused === */
   .ph-lead{padding:48px 16px 22px;background:#070707;color:#f0eeea;min-height:540px}
   .ph-lead h4{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:22px;letter-spacing:-0.025em;line-height:1.1;color:#f0eeea;margin-bottom:14px;
   }
   .ph-lead h4 em{font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -1503,7 +1503,7 @@
     width:5px;height:5px;border-radius:50%;background:var(--grad);
   }
   .studio-cards-intro h3{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:clamp(22px, 2.4vw, 32px);line-height:1.05;letter-spacing:-0.025em;
     color:var(--white);
   }
@@ -1552,7 +1552,7 @@
     animation:pulse 2.4s ease-in-out infinite;
   }
   .studio-card .num{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:32px;letter-spacing:-0.035em;line-height:1;color:var(--white);
   }
   .studio-card .num sup{
@@ -1592,7 +1592,7 @@
   }
   .studio-card.alert .card-head{color:#ee6bcf}
   .studio-card .lead-body{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:15px;line-height:1.3;letter-spacing:-0.015em;color:var(--white);
   }
   .studio-card .lead-body em{font-style:italic;color:var(--grey)}
@@ -1851,7 +1851,7 @@
   }
   /* LEFT — headline + lede */
   .whynow-head h2{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:clamp(40px, 5.4vw, 76px);
     line-height:1;letter-spacing:-0.038em;
     color:var(--white);
@@ -1865,7 +1865,7 @@
   }
   .whynow-head p{
     margin-top:28px;max-width:46ch;
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:clamp(16px, 1.3vw, 19px);
     line-height:1.5;color:var(--grey);
     letter-spacing:-0.008em;
@@ -1989,7 +1989,7 @@
     animation:pulse 2.4s ease-in-out infinite;
   }
   .whynow-mod h4{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:20px;letter-spacing:-0.022em;line-height:1.1;color:var(--white);
   }
   .whynow-mod h4 em{
@@ -2032,7 +2032,7 @@
     text-transform:uppercase;color:var(--grey-60);
   }
   .whynow-card h3{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:28px;letter-spacing:-0.025em;line-height:1.05;color:var(--white);
   }
   .whynow-card h3 em{
@@ -2070,7 +2070,7 @@
     animation:pulse 2.4s ease-in-out infinite;
   }
   .whynow-takeaway p{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:clamp(24px, 2.9vw, 38px);
     line-height:1.25;letter-spacing:-0.025em;
     color:var(--white);max-width:32ch;text-wrap:balance;
@@ -2254,7 +2254,7 @@
     animation:pulse 2.4s ease-in-out infinite;
   }
   .waitlist h2{
-    font-family:var(--aitemz);font-weight:300;
+    font-family:var(--pi);font-weight:300;
     font-size:clamp(48px,8vw,128px);
     line-height:.96;letter-spacing:-0.04em;
     color:var(--white);
@@ -2334,7 +2334,7 @@
     color:var(--white);font-size:18px;
   }
   .wsuccess .t{
-    font-family:var(--aitemz);font-weight:300;font-size:26px;
+    font-family:var(--pi);font-weight:300;font-size:26px;
     letter-spacing:-0.025em;color:var(--white);
   }
 
@@ -2380,7 +2380,7 @@
   footer > *{position:relative;z-index:1}
   .foot-brand{grid-column:1 / span 2}
   .foot-brand .mark{display:flex;align-items:center;gap:12px;margin-bottom:16px;line-height:1}
-  .foot-brand .mark .w{font-family:var(--aitemz);font-weight:400;font-size:22px;letter-spacing:-0.028em;text-transform:none;color:var(--white);line-height:1;display:inline-flex;align-items:flex-start;transform:translateY(-0.05em)}
+  .foot-brand .mark .w{font-family:var(--pi);font-weight:400;font-size:22px;letter-spacing:-0.028em;text-transform:none;color:var(--white);line-height:1;display:inline-flex;align-items:flex-start;transform:translateY(-0.05em)}
   .foot-brand .tag{
     font-family:var(--mono);font-size:11px;letter-spacing:.2em;
     text-transform:uppercase;color:var(--grey-60);
@@ -2646,7 +2646,7 @@
 
     /* --- COMPARE TABLE ---
        The 3-column desktop comparison would be illegible on mobile. We turn it
-       into a stacked card list: each dimension becomes a section with the AITEM
+       into a stacked card list: each dimension becomes a section with the PRODUCT
        row first (highlighted) and the traditional row immediately under it. */
     .compare{
       grid-template-columns:1fr;
