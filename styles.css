@@ -1,15 +1,15 @@
   /* ---------- BRAND TOKENS ---------- */
   :root{
-    --white:#f0eeea;
-    --white-pure:#ffffff;
-    --black:#070707;
-    --black-deep:#000000;
-    --black-surface:#141414;
-    --grey:#c2bfb8;
-    --grey-60:#76746f;
-    --grey-80:#3f3d3a;
-    --line:rgba(248,248,247,0.07);
-    --line-strong:rgba(248,248,247,0.16);
+    --white:#1a1712;
+    --white-pure:#000000;
+    --black:#f4f1ea;
+    --black-deep:#ffffff;
+    --black-surface:#eae5db;
+    --grey:#47443c;
+    --grey-60:#6c695f;
+    --grey-80:#b2aea4;
+    --line:rgba(20,17,12,0.10);
+    --line-strong:rgba(20,17,12,0.18);
     --purple:#ee6bcf;
     --orange:#fcc24c;
     --grad: linear-gradient(115deg, #ee6bcf 0%, #f59494 45%, #fcc24c 100%);
@@ -66,10 +66,10 @@
     width:100%;
   }
   .grid-guide span{
-    border-left:1px solid rgba(248,248,247,0.03);
+    border-left:1px solid rgba(20,17,12,0.03);
     height:100%;
   }
-  .grid-guide span:last-child{border-right:1px solid rgba(248,248,247,0.03)}
+  .grid-guide span:last-child{border-right:1px solid rgba(20,17,12,0.03)}
 
   /* ambient grain — dropped mix-blend-mode:overlay (forces full-viewport
      recomposite every scroll frame). Lower opacity + lighter sample keeps
@@ -94,7 +94,7 @@
   }
   nav.scrolled{
     padding:14px 40px;
-    background:rgba(21,21,21,0.86);
+    background:rgba(244,241,234,0.82);
     backdrop-filter:blur(10px);
     -webkit-backdrop-filter:blur(10px);
     border-bottom-color:var(--line);
@@ -296,7 +296,7 @@
     padding:8px 14px;
     border:1px solid var(--line-strong);
     border-radius:999px;
-    background:rgba(248,248,247,0.03);
+    background:rgba(20,17,12,0.03);
     backdrop-filter:blur(6px);
     font-family:var(--mono);font-size:11px;font-weight:400;
     letter-spacing:0.16em;text-transform:uppercase;
@@ -432,14 +432,14 @@
        --nav-h is set in JS and updates on scroll/resize. */
     top:var(--nav-h, 62px);
     z-index:90;            /* below nav (z:100), above page content */
-    background:rgba(7,7,7,0.92);
+    background:rgba(244,241,234,0.86);
     backdrop-filter:blur(10px);
     -webkit-backdrop-filter:blur(10px);
     transition:background .35s ease, border-color .35s ease;
   }
   /* When stuck against the nav, tighten the chrome to match a unified header bar */
   .marquee.stuck{
-    background:rgba(21,21,21,0.94);
+    background:rgba(244,241,234,0.9);
     border-top-color:transparent;
     border-bottom-color:var(--line);
   }
@@ -571,7 +571,7 @@
     min-height:320px;
     display:flex;flex-direction:column;
   }
-  .cap:hover{background:rgba(248,248,247,0.025)}
+  .cap:hover{background:rgba(20,17,12,0.025)}
   .cap::before{
     content:"";position:absolute;left:0;right:0;top:-1px;height:1px;
     background:var(--grad);
@@ -681,7 +681,7 @@
     cursor:pointer;
     transition:background .35s ease;
   }
-  .stat.expandable:hover{background:rgba(248,248,247,0.025)}
+  .stat.expandable:hover{background:rgba(20,17,12,0.025)}
   .stat-toggle{
     margin-top:18px;
     align-self:flex-start;
@@ -703,7 +703,7 @@
   }
   .stat-toggle:hover{
     border-color:var(--white);
-    background:rgba(248,248,247,0.04);
+    background:rgba(20,17,12,0.04);
   }
   .stat-toggle-icon{
     position:relative;
@@ -754,7 +754,7 @@
   }
   .stat.is-open .stat-toggle{
     border-color:var(--white);
-    background:rgba(248,248,247,0.06);
+    background:rgba(20,17,12,0.06);
   }
   .stat-num{
     font-family:var(--pi);
@@ -828,7 +828,7 @@
     background:linear-gradient(to bottom, var(--black) 0%, var(--black) 88%, transparent 100%);
   }
   .cmp-col.product .cmp-col-head{
-    background:linear-gradient(to bottom, #0c0a09 0%, #0c0a09 88%, transparent 100%);
+    background:linear-gradient(to bottom, #f6f2eb 0%, #f6f2eb 88%, transparent 100%);
   }
 
   /* h3 sits at the top of the sticky head, with a solid background so it
@@ -840,7 +840,7 @@
     z-index:2;
     background:var(--black);
   }
-  .cmp-col.product .cmp-col-head h3{background:#0c0a09}
+  .cmp-col.product .cmp-col-head h3{background:#f6f2eb}
 
   /* Progress rail sits at the bottom of the sticky head. Extra margin-top
      reserves room above it where the eyebrow lands at the end of the
@@ -873,14 +873,14 @@
   .cmp-progress{
     position:relative;
     height:2px;width:100%;
-    background:rgba(255,255,255,0.06);
+    background:rgba(20,17,12,0.08);
     overflow:hidden;
     border-radius:2px;
   }
   .cmp-progress-fill{
     position:absolute;inset:0 auto 0 0;
     width:calc(var(--cmp-progress, 0) * 100%);
-    background:linear-gradient(90deg, rgba(255,255,255,0.16), rgba(255,255,255,0.42));
+    background:linear-gradient(90deg, rgba(20,17,12,0.22), rgba(20,17,12,0.5));
     transition:width .15s linear;
   }
   .cmp-col.product .cmp-progress-fill{
@@ -1061,7 +1061,7 @@
     display:inline-flex;align-items:center;gap:10px;
     padding:8px 16px;
     border:1px solid var(--line-strong);border-radius:999px;
-    background:rgba(248,248,247,0.03);backdrop-filter:blur(8px);
+    background:rgba(20,17,12,0.03);backdrop-filter:blur(8px);
     font-family:var(--mono);font-size:10px;letter-spacing:.22em;
     text-transform:uppercase;color:var(--grey-60);
     z-index:5;white-space:nowrap;
@@ -1531,7 +1531,7 @@
     padding-bottom:24px;
   }
   .studio-card{
-    background:rgba(20,20,20,0.85);
+    background:rgba(255,255,255,0.8);
     backdrop-filter:blur(10px);
     border:1px solid var(--line-strong);
     padding:14px 18px;margin-bottom:10px;
@@ -1560,11 +1560,11 @@
   }
   .studio-card .delta{
     font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;
-    color:#7ed99a;margin-top:6px;
+    color:#1f9d57;margin-top:6px;
     display:inline-flex;align-items:center;gap:6px;
   }
   .studio-card .delta::before{content:"↑";font-size:11px}
-  .studio-card .delta.neg{color:#f59494}
+  .studio-card .delta.neg{color:#cf5a52}
   .studio-card .delta.neg::before{content:"↓"}
 
   .studio-spark{
@@ -1588,7 +1588,7 @@
 
   .studio-card.alert{
     border-color:rgba(238,107,207,.4);
-    background:linear-gradient(135deg, rgba(238,107,207,0.08), rgba(20,20,20,0.85) 60%);
+    background:linear-gradient(135deg, rgba(238,107,207,0.08), rgba(255,255,255,0.8) 60%);
   }
   .studio-card.alert .card-head{color:#ee6bcf}
   .studio-card .lead-body{
@@ -1639,7 +1639,7 @@
       white-space:nowrap;text-align:center;
       font-size:9px;letter-spacing:.08em;padding:6px 14px;
       z-index:10;
-      background:rgba(7,7,7,0.7);
+      background:rgba(244,241,234,0.75);
       backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
     }
     .studio-eyebrow .eyebrow-tail{display:none}
@@ -1792,9 +1792,9 @@
     grid-column:2 / span 1;
     color:var(--white);
     border-left:1px solid var(--line);
-    background:rgba(248,248,247,0.015);
+    background:rgba(20,17,12,0.015);
   }
-  .compare-cell.yes:hover{background:rgba(248,248,247,0.04)}
+  .compare-cell.yes:hover{background:rgba(20,17,12,0.04)}
   .compare-cell.no{
     grid-column:3 / span 1;
     color:var(--grey-60);
@@ -1901,7 +1901,7 @@
   }
   /* connecting lines: subtle by default, glow when their data dot passes */
   .whynow-diagram .conn{
-    stroke:rgba(248,248,247,0.18);
+    stroke:rgba(20,17,12,0.18);
     stroke-width:1;fill:none;
     stroke-dasharray:3 4;
   }
@@ -1915,7 +1915,7 @@
     position:absolute;left:18%;top:50%;transform:translate(-50%,-50%);
     width:140px;height:140px;border-radius:50%;
     border:1px solid var(--line-strong);
-    background:rgba(248,248,247,0.025);
+    background:rgba(20,17,12,0.025);
     display:flex;align-items:center;justify-content:center;
     backdrop-filter:blur(6px);
   }
@@ -1946,7 +1946,7 @@
     position:absolute;
     padding:5px 10px;
     border:1px solid var(--line-strong);border-radius:999px;
-    background:#0c0c0b;
+    background:#ffffff;
     font-family:var(--mono);font-size:9px;letter-spacing:.2em;
     text-transform:uppercase;color:var(--white);
     display:inline-flex;align-items:center;gap:6px;
@@ -1966,7 +1966,7 @@
     width:46%;min-width:240px;
     padding:18px 20px;
     border:1px solid var(--line-strong);
-    background:#0c0c0b;
+    background:#ffffff;
     display:flex;flex-direction:column;gap:6px;
     z-index:2;
     opacity:0;transform:translateX(20px);
@@ -2026,7 +2026,7 @@
   .whynow-card.c2.in{transition-delay:.1s}
   .whynow-card.c3.in{transition-delay:.2s}
   .whynow-card:last-child{border-right:none}
-  .whynow-card:hover{background:rgba(248,248,247,0.02)}
+  .whynow-card:hover{background:rgba(20,17,12,0.02)}
   .whynow-card .num{
     font-family:var(--mono);font-size:10px;letter-spacing:.22em;
     text-transform:uppercase;color:var(--grey-60);
@@ -2245,7 +2245,7 @@
     display:inline-flex;align-items:center;gap:10px;
     padding:8px 16px;border:1px solid var(--line-strong);
     border-radius:999px;
-    background:rgba(248,248,247,0.03);
+    background:rgba(20,17,12,0.03);
     backdrop-filter:blur(8px);
   }
   .waitlist-label .d{
@@ -2278,7 +2278,7 @@
     border:1px solid var(--line-strong);
     border-radius:999px;
     overflow:hidden;
-    background:rgba(248,248,247,0.04);
+    background:rgba(20,17,12,0.04);
     backdrop-filter:blur(10px);
     transition:border-color .3s, box-shadow .3s;
     width:100%;
@@ -2298,7 +2298,7 @@
     color:var(--white);
     text-transform:uppercase;
   }
-  .wform input::placeholder{color:rgba(248,248,247,.35);text-transform:uppercase;letter-spacing:.14em}
+  .wform input::placeholder{color:rgba(20,17,12,.35);text-transform:uppercase;letter-spacing:.14em}
   .wform button{
     font-family:var(--mono);font-size:11px;font-weight:500;
     letter-spacing:.18em;text-transform:uppercase;
@@ -2328,7 +2328,7 @@
   .wform.hidden{display:none}
   .wsuccess .check{
     width:52px;height:52px;border-radius:50%;
-    background:rgba(248,248,247,.08);
+    background:rgba(20,17,12,.08);
     border:1px solid var(--white);
     display:flex;align-items:center;justify-content:center;
     color:var(--white);font-size:18px;
@@ -2580,7 +2580,7 @@
       padding:26px 22px 28px;
       border:1px solid var(--line);
       border-radius:18px;
-      background:rgba(248,248,247,0.02);
+      background:rgba(20,17,12,0.02);
     }
     .cap-num{margin-bottom:36px}
     .cap-title{font-size:20px;margin-bottom:12px}
@@ -2588,7 +2588,7 @@
     /* the inline-styled 5th cap (background tint) — promote it as the
        "summary" card without breaking layout */
     .cap[style]{
-      background:rgba(248,248,247,0.05) !important;
+      background:rgba(20,17,12,0.05) !important;
       border-right:1px solid var(--line) !important;
     }
     /* the moving accent hairline doesn't read inside a rounded card — kill it */
@@ -2662,7 +2662,7 @@
       padding:18px 16px;
     }
     .compare-head.item{
-      background:rgba(248,248,247,0.03);
+      background:rgba(20,17,12,0.03);
       border-top:1px solid var(--line);
     }
     .compare-dim{
@@ -2684,7 +2684,7 @@
     }
     .compare-cell.yes{
       border-bottom:none;
-      background:rgba(248,248,247,0.025);
+      background:rgba(20,17,12,0.025);
     }
     .compare-cell.no{
       border-bottom:1px solid var(--line);
@@ -3307,7 +3307,7 @@
 
   /* Capabilities "summary" card (5th) */
   .cap-summary{
-    background:rgba(248,248,247,0.04);
+    background:rgba(20,17,12,0.04);
     border-right:none;
   }
   .cap-num-muted{color:var(--grey-60)}
@@ -3316,9 +3316,38 @@
   .studio-screen-eyebrow.studio-screen-eyebrow-dark{color:#9a9892}
 
   /* Studio cards: keep <strong> bright on alert cards */
-  .studio-card.alert .lead-body strong{color:#f0eeea;font-weight:500}
-  .studio-card .lead-body strong{color:#f0eeea;font-weight:500}
+  .studio-card.alert .lead-body strong{color:#1a1712;font-weight:500}
+  .studio-card .lead-body strong{color:#1a1712;font-weight:500}
   .studio-card .delta.delta-alert{color:#ee6bcf;margin-top:14px}
 
   /* Why-now: ensure +4,700% / Vogue strongs read white */
   .whynow-card p strong{color:var(--white)}
+
+  /* ============================================================
+     LIGHT THEME — scoped adjustments
+     The global palette is inverted via the :root tokens. The phone
+     mockup and the QR-intro splash stay dark by design (a device
+     screen and a scanner viewfinder), and use hardcoded hexes so the
+     token flip leaves them alone. These rules fix the few spots a
+     token flip alone can't.
+  ============================================================ */
+  /* Ambient: soften grain + orbs so they read as gentle tints on paper */
+  body::after{opacity:.05}
+  .orb{opacity:.20}
+  .orb.two{opacity:.15}
+  .orb.three{opacity:.13}
+  .waitlist-orb.w1{opacity:.18}
+  .waitlist-orb.w2{opacity:.16}
+  .waitlist-orb.w3{opacity:.10}
+
+  /* Keep dark text on the bright brand gradient (button hover) */
+  .wform button:hover{color:#1a1712}
+
+  /* Ticker hover: a readable amber on paper instead of pale gold */
+  .marquee-track .item a:hover{color:#b5750a}
+
+  /* Studio dashboard cards: a soft lift off the light section */
+  .studio-card{box-shadow:0 14px 34px -22px rgba(20,17,12,.30)}
+
+  /* QR intro stays dark — keep its meta strip legible on the dark splash */
+  .qr-intro .qr-meta{color:#8d8a80;border-top-color:rgba(248,248,247,0.10)}
